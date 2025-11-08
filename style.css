@@ -1,0 +1,89 @@
+/* Apply the Google Delius font to everything */
+body {
+    text-align: center;
+    font-family: 'Delius', cursive;
+    background-color: #ffe6f2; /* soft pink background for aesthetic */
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #714dff;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #5924ed;
+    font-size: 2em;
+    margin-top: 10px;
+}
+
+h4 {
+    color: #8c18eb;
+    font-size: 1.2em;
+    margin-top: 5px;
+}
+
+#ash-img {
+    width: 180px;
+    border-radius: 10px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.gift-section{
+    margin-top: 50px;
+}
+.gift-title{
+    margin-bottom: 10px;
+}
+.gift-hint{
+    margin-top: 0;
+}
+.gift-img{
+    margin: 0 auto;
+    width: 400px;
+    height: 400px;
+    border-radius: 3%;
+    background-image: url("gift.jpg");
+    background-size: cover;
+}
+#gift-2{
+    margin: 0 auto;
+    width: 800px;
+    height: 400px;
+    border-radius: 3%;
+    background-image: url("gift.jpg");
+    background-size: cover;
+}
+
+#gift-1:hover{
+    background-image: url(happy.webp);
+}
+
+#gift-2:hover{
+    background-image: url(barney-wink.gif);
+    background-size: cover;
+}
+
+#gift-3:hover{
+    background-image: url(gifashi.gif);
+}
+
+.corner-gif {
+    position: absolute;
+    width: 220px;
+    height: auto; /* keeps aspect ratio */
+    top: 5px;
+}
+
+
+/* Positioning for each corner */
+.left-gif {
+    left: 10px;
+}
+
+.right-gif {
+    right: 10px;
+}
